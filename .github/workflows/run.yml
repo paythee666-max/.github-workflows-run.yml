@@ -22,5 +22,4 @@ jobs:
           API_ID: ${{ secrets.API_ID }}
           API_HASH: ${{ secrets.API_HASH }}
           SESSION: ${{ secrets.SESSION }}
-        run: python3 main.py
-
+        run: python3 muserbot.py
